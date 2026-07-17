@@ -7,8 +7,17 @@
 
 .sidebar {
     background-color: red;
-    width: 20vw;
+    width: 15vw;
     font-family: 'Fira Sans', sans-serif;
+}
+
+.sidebar nav {
+    padding: 30px;
+}
+
+.sidebar nav li {
+    list-style: none;
+    font-size: 25px;
 }
 
 .main {
